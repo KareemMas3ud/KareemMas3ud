@@ -44,7 +44,113 @@
     </linearGradient>
   </defs>
 
-  <!-- Rounded Background Layers (No <clipPath> wrapper so Chromium SVG-in-img repaints animations reliably) -->
+  <!-- GitHub-Proven CSS Keyframes (Exact Engine as Platane/snk, Root Coordinates, Zero clipPath, Zero Reduced-Motion Freeze) -->
+  <style>
+    .pill-halo {
+      transform-origin: 988px 51px;
+      animation: pillPulse 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .pill-dot {
+      transform-origin: 988px 51px;
+      animation: coreBreath 2.4s ease-in-out infinite;
+    }
+    .rf-radar-1 {
+      transform-origin: 1052px 148px;
+      animation: radarWave 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .rf-radar-2 {
+      transform-origin: 1052px 148px;
+      animation: radarWaveSoft 3.2s cubic-bezier(0.22, 1, 0.36, 1) 1.6s infinite;
+    }
+    .rf-mid-ring {
+      animation: midRingBreath 3.2s ease-in-out infinite;
+    }
+    .rf-node-halo {
+      transform-origin: 1052px 148px;
+      animation: pillPulse 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .rf-node {
+      transform-origin: 1052px 148px;
+      animation: coreBreath 2.4s ease-in-out infinite;
+    }
+    .rf-wave {
+      stroke-dasharray: 10 6;
+      animation: waveDrift 2.4s linear infinite, waveGlow 3.2s ease-in-out infinite;
+    }
+
+    @keyframes pillPulse {
+      0% {
+        opacity: 0.85;
+        transform: scale(1);
+      }
+      78%, 100% {
+        opacity: 0;
+        transform: scale(3);
+      }
+    }
+
+    @keyframes coreBreath {
+      0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      50% {
+        opacity: 0.6;
+        transform: scale(1.18);
+      }
+    }
+
+    @keyframes radarWave {
+      0% {
+        opacity: 0.72;
+        transform: scale(0.15);
+      }
+      82%, 100% {
+        opacity: 0;
+        transform: scale(1.03);
+      }
+    }
+
+    @keyframes radarWaveSoft {
+      0% {
+        opacity: 0.45;
+        transform: scale(0.15);
+      }
+      82%, 100% {
+        opacity: 0;
+        transform: scale(1.03);
+      }
+    }
+
+    @keyframes midRingBreath {
+      0%, 100% {
+        opacity: 0.45;
+      }
+      50% {
+        opacity: 1;
+      }
+    }
+
+    @keyframes waveDrift {
+      0% {
+        stroke-dashoffset: 0;
+      }
+      100% {
+        stroke-dashoffset: -32;
+      }
+    }
+
+    @keyframes waveGlow {
+      0%, 100% {
+        stroke-opacity: 0.32;
+      }
+      50% {
+        stroke-opacity: 0.72;
+      }
+    }
+  </style>
+
+  <!-- Rounded Background Layers -->
   <rect x="0.5" y="0.5" width="1199" height="309" rx="19.5" fill="url(#bg-base)" />
   <rect x="0.5" y="0.5" width="1199" height="309" rx="19.5" fill="url(#wash-crimson)" />
   <rect x="0.5" y="0.5" width="1199" height="309" rx="19.5" fill="url(#wash-slate)" />
@@ -58,43 +164,16 @@
     <line x1="780" y1="196" x2="1184" y2="196" />
   </g>
 
-  <!-- Native SVG SMIL Animated RF / Signal Reticle -->
-  <g>
-    <!-- Guide Circles -->
-    <circle cx="1052" cy="148" r="64" stroke="url(#signal-fade)" stroke-width="1" />
-    <circle cx="1052" cy="148" r="38" stroke="url(#signal-fade)" stroke-width="1">
-      <animate attributeName="opacity" values="0.45;1;0.45" dur="3.2s" repeatCount="indefinite" />
-    </circle>
-
-    <!-- Expanding Concentric RF Radar Pulse Waves (Primary + Staggered Echo) -->
-    <circle cx="1052" cy="148" r="10" fill="none" stroke="#ff6363" stroke-width="1.8">
-      <animate attributeName="r" values="10;66;66" keyTimes="0;0.82;1" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
-      <animate attributeName="opacity" values="0.72;0;0" keyTimes="0;0.82;1" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
-    </circle>
-    <circle cx="1052" cy="148" r="10" fill="none" stroke="#ff6363" stroke-width="1.3" opacity="0">
-      <animate attributeName="r" values="10;66;66" keyTimes="0;0.82;1" dur="3.2s" begin="1.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
-      <animate attributeName="opacity" values="0.45;0;0" keyTimes="0;0.82;1" dur="3.2s" begin="1.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
-    </circle>
-
-    <!-- Crosshair Axes -->
-    <line x1="972" y1="148" x2="1132" y2="148" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" />
-    <line x1="1052" y1="68" x2="1052" y2="228" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" />
-
-    <!-- Drifting Signal Waveform -->
-    <path d="M 988 148 Q 1004 122 1020 148 T 1052 148 T 1084 148 T 1116 148" stroke="#e6e6e6" stroke-width="1.6" stroke-dasharray="10 6" fill="none">
-      <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="2.4s" repeatCount="indefinite" />
-      <animate attributeName="stroke-opacity" values="0.32;0.7;0.32" dur="3.2s" repeatCount="indefinite" />
-    </path>
-
-    <!-- Center Coral Pulse Beacon Node -->
-    <circle cx="1052" cy="148" r="4" fill="none" stroke="#ff6363" stroke-width="1.6">
-      <animate attributeName="r" values="4;12;12" keyTimes="0;0.78;1" dur="2.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
-      <animate attributeName="opacity" values="0.85;0;0" keyTimes="0;0.78;1" dur="2.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
-    </circle>
-    <circle cx="1052" cy="148" r="3.4" fill="#ff6363">
-      <animate attributeName="opacity" values="1;0.62;1" dur="2.4s" repeatCount="indefinite" />
-    </circle>
-  </g>
+  <!-- Animated Precision RF / Signal Reticle (Root Coordinates: 1052, 148) -->
+  <circle cx="1052" cy="148" r="64" stroke="url(#signal-fade)" stroke-width="1" />
+  <circle cx="1052" cy="148" r="38" stroke="url(#signal-fade)" stroke-width="1" class="rf-mid-ring" />
+  <circle cx="1052" cy="148" r="64" fill="none" stroke="#ff6363" stroke-width="1.8" class="rf-radar-1" />
+  <circle cx="1052" cy="148" r="64" fill="none" stroke="#ff6363" stroke-width="1.3" opacity="0" class="rf-radar-2" />
+  <line x1="972" y1="148" x2="1132" y2="148" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" />
+  <line x1="1052" y1="68" x2="1052" y2="228" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" />
+  <path d="M 988 148 Q 1004 122 1020 148 T 1052 148 T 1084 148 T 1116 148" stroke="#e6e6e6" stroke-width="1.6" fill="none" class="rf-wave" />
+  <circle cx="1052" cy="148" r="4" fill="none" stroke="#ff6363" stroke-width="1.5" class="rf-node-halo" />
+  <circle cx="1052" cy="148" r="3.4" fill="#ff6363" class="rf-node" />
 
   <!-- Corner Precision Crop Marks -->
   <g stroke="#363739" stroke-width="1" stroke-opacity="0.75">
@@ -104,9 +183,8 @@
     <path d="M 1168 290 H 1180 V 278" />
   </g>
 
-  <!-- Top Bar: Brand Mark (Left) + Live Portfolio Pill (Right) -->
+  <!-- Top-Left Brand Mark -->
   <g transform="translate(56, 44)">
-    <!-- Coral Pulse Diamond Mark -->
     <path d="M8 1L15 8L8 15L1 8L8 1Z" fill="#ff6363" />
     <path d="M8 4.8L11.2 8L8 11.2L4.8 8L8 4.8Z" fill="#040506" />
     <text
@@ -120,27 +198,19 @@
     >kareemmas3ud</text>
   </g>
 
-  <!-- Top-Right Live Domain Pill (SMIL Coral Pulse Breathing Halo: r 4 -> 12, opacity 0.85 -> 0, 2.4s) -->
-  <g transform="translate(972, 37)">
-    <rect x="0" y="0" width="172" height="28" rx="14" fill="#111214" stroke="#363739" stroke-width="1" />
-    <circle cx="16" cy="14" r="4" fill="none" stroke="#ff6363" stroke-width="1.6">
-      <animate attributeName="r" values="4;12;12" keyTimes="0;0.78;1" dur="2.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
-      <animate attributeName="opacity" values="0.85;0;0" keyTimes="0;0.78;1" dur="2.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
-    </circle>
-    <circle cx="16" cy="14" r="3.2" fill="#ff6363">
-      <animate attributeName="r" values="3;3.8;3" dur="2.4s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;0.6;1" dur="2.4s" repeatCount="indefinite" />
-    </circle>
-    <text
-      x="30"
-      y="18"
-      fill="#e6e6e6"
-      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
-      font-size="11.5"
-      font-weight="500"
-      letter-spacing="0.2"
-    >kareemmas3ud.me</text>
-  </g>
+  <!-- Top-Right Live Domain Pill (Root Coordinates: dot at 988, 51 — zero parent translate) -->
+  <rect x="972" y="37" width="172" height="28" rx="14" fill="#111214" stroke="#363739" stroke-width="1" />
+  <circle cx="988" cy="51" r="4" fill="none" stroke="#ff6363" stroke-width="1.5" class="pill-halo" />
+  <circle cx="988" cy="51" r="3.2" fill="#ff6363" class="pill-dot" />
+  <text
+    x="1002"
+    y="55"
+    fill="#e6e6e6"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    font-size="11.5"
+    font-weight="500"
+    letter-spacing="0.2"
+  >kareemmas3ud.me</text>
 
   <!-- Architectural Oversized Name Lockup -->
   <text
