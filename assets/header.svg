@@ -38,249 +38,147 @@
 
     <!-- Subtle RF / Signal Arc Gradient -->
     <linearGradient id="signal-fade" x1="870" y1="70" x2="1150" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.04" />
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05" />
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.05" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06" />
     </linearGradient>
-
-    <clipPath id="card-clip">
-      <rect x="1" y="1" width="1198" height="308" rx="19" />
-    </clipPath>
   </defs>
 
-  <!-- Proven GitHub-Compatible Inline CSS Animations (Same Engine as Platane/snk, No Reduced-Motion Lock) -->
-  <style>
-    .pill-halo {
-      transform-origin: 16px 14px;
-      animation: haloExpand 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
-    }
-    .pill-dot {
-      transform-origin: 16px 14px;
-      animation: dotBreath 2.4s ease-in-out infinite;
-    }
-    .rf-node-halo {
-      transform-origin: 1052px 148px;
-      animation: nodeHalo 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
-    }
-    .rf-node {
-      transform-origin: 1052px 148px;
-      animation: dotBreath 2.4s ease-in-out infinite;
-    }
-    .rf-radar-1 {
-      transform-origin: 1052px 148px;
-      animation: radarRipple 3.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
-    }
-    .rf-radar-2 {
-      transform-origin: 1052px 148px;
-      animation: radarRippleSoft 3.6s cubic-bezier(0.22, 1, 0.36, 1) 1.8s infinite;
-    }
-    .rf-mid-ring {
-      animation: ringBreath 3.6s ease-in-out infinite;
-    }
-    .rf-wave {
-      stroke-dasharray: 10 6;
-      animation: waveShift 2.6s linear infinite, waveOpacity 3.6s ease-in-out infinite;
-    }
+  <!-- Rounded Background Layers (No <clipPath> wrapper so Chromium SVG-in-img repaints animations reliably) -->
+  <rect x="0.5" y="0.5" width="1199" height="309" rx="19.5" fill="url(#bg-base)" />
+  <rect x="0.5" y="0.5" width="1199" height="309" rx="19.5" fill="url(#wash-crimson)" />
+  <rect x="0.5" y="0.5" width="1199" height="309" rx="19.5" fill="url(#wash-slate)" />
 
-    @keyframes haloExpand {
-      0% {
-        opacity: 0.85;
-        transform: scale(1);
-      }
-      78%, 100% {
-        opacity: 0;
-        transform: scale(2.75);
-      }
-    }
-
-    @keyframes nodeHalo {
-      0% {
-        opacity: 0.85;
-        transform: scale(1);
-      }
-      78%, 100% {
-        opacity: 0;
-        transform: scale(3);
-      }
-    }
-
-    @keyframes dotBreath {
-      0%, 100% {
-        opacity: 1;
-        transform: scale(1);
-      }
-      50% {
-        opacity: 0.65;
-        transform: scale(1.16);
-      }
-    }
-
-    @keyframes radarRipple {
-      0% {
-        opacity: 0.55;
-        transform: scale(0.16);
-      }
-      82%, 100% {
-        opacity: 0;
-        transform: scale(1.04);
-      }
-    }
-
-    @keyframes radarRippleSoft {
-      0% {
-        opacity: 0.36;
-        transform: scale(0.16);
-      }
-      82%, 100% {
-        opacity: 0;
-        transform: scale(1.04);
-      }
-    }
-
-    @keyframes ringBreath {
-      0%, 100% {
-        opacity: 0.45;
-      }
-      50% {
-        opacity: 0.95;
-      }
-    }
-
-    @keyframes waveShift {
-      from {
-        stroke-dashoffset: 0;
-      }
-      to {
-        stroke-dashoffset: -32;
-      }
-    }
-
-    @keyframes waveOpacity {
-      0%, 100% {
-        stroke-opacity: 0.28;
-      }
-      50% {
-        stroke-opacity: 0.6;
-      }
-    }
-  </style>
-
-  <!-- Outer Rounded Frame (Crisp in Both GitHub Dark & Light Mode) -->
-  <g clip-path="url(#card-clip)">
-    <rect x="0" y="0" width="1200" height="310" fill="url(#bg-base)" />
-    <rect x="0" y="0" width="1200" height="310" fill="url(#wash-crimson)" />
-    <rect x="0" y="0" width="1200" height="310" fill="url(#wash-slate)" />
-
-    <!-- Subtle Architectural Grid Rules (Right Quadrant Only) -->
-    <g stroke="#ffffff" stroke-opacity="0.03" stroke-width="1">
-      <line x1="840" y1="0" x2="840" y2="310" />
-      <line x1="960" y1="0" x2="960" y2="310" />
-      <line x1="1080" y1="0" x2="1080" y2="310" />
-      <line x1="780" y1="100" x2="1200" y2="100" />
-      <line x1="780" y1="196" x2="1200" y2="196" />
-    </g>
-
-    <!-- Animated Precision RF / Signal Reticle -->
-    <g>
-      <circle cx="1052" cy="148" r="64" stroke="url(#signal-fade)" stroke-width="1" />
-      <circle cx="1052" cy="148" r="38" stroke="url(#signal-fade)" stroke-width="1" class="rf-mid-ring" />
-
-      <!-- Concentric RF Radar Pulse Waves -->
-      <circle cx="1052" cy="148" r="64" fill="none" stroke="#ff6363" stroke-width="1.4" class="rf-radar-1" />
-      <circle cx="1052" cy="148" r="64" fill="none" stroke="#ff6363" stroke-width="1.1" opacity="0" class="rf-radar-2" />
-
-      <!-- Crosshair Axes -->
-      <line x1="972" y1="148" x2="1132" y2="148" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" />
-      <line x1="1052" y1="68" x2="1052" y2="228" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" />
-
-      <!-- Drifting Signal Waveform -->
-      <path d="M 988 148 Q 1004 122 1020 148 T 1052 148 T 1084 148 T 1116 148" stroke="#e6e6e6" stroke-width="1.35" fill="none" class="rf-wave" />
-
-      <!-- Center Coral Pulse Beacon Node -->
-      <circle cx="1052" cy="148" r="4" fill="none" stroke="#ff6363" stroke-width="1.3" class="rf-node-halo" />
-      <circle cx="1052" cy="148" r="3.2" fill="#ff6363" class="rf-node" />
-    </g>
-
-    <!-- Corner Precision Crop Marks -->
-    <g stroke="#363739" stroke-width="1" stroke-opacity="0.75">
-      <path d="M 20 32 V 20 H 32" />
-      <path d="M 1168 20 H 1180 V 32" />
-      <path d="M 20 278 V 290 H 32" />
-      <path d="M 1168 290 H 1180 V 278" />
-    </g>
-
-    <!-- Top Bar: Brand Mark (Left) + Live Portfolio Pill (Right) -->
-    <g transform="translate(56, 44)">
-      <!-- Coral Pulse Diamond Mark (Exact Portfolio Nav Geometry) -->
-      <path d="M8 1L15 8L8 15L1 8L8 1Z" fill="#ff6363" />
-      <path d="M8 4.8L11.2 8L8 11.2L4.8 8L8 4.8Z" fill="#040506" />
-      <text
-        x="26"
-        y="12.5"
-        fill="#ffffff"
-        font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-        font-size="13.5"
-        font-weight="600"
-        letter-spacing="0.2"
-      >kareemmas3ud</text>
-    </g>
-
-    <!-- Top-Right Live Domain Pill (Breathing Coral Pulse Halo) -->
-    <g transform="translate(972, 37)">
-      <rect x="0" y="0" width="172" height="28" rx="14" fill="#111214" stroke="#363739" stroke-width="1" />
-      <circle cx="16" cy="14" r="4" fill="none" stroke="#ff6363" stroke-width="1.35" class="pill-halo" />
-      <circle cx="16" cy="14" r="3" fill="#ff6363" class="pill-dot" />
-      <text
-        x="30"
-        y="18"
-        fill="#e6e6e6"
-        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
-        font-size="11.5"
-        font-weight="500"
-        letter-spacing="0.2"
-      >kareemmas3ud.me</text>
-    </g>
-
-    <!-- Architectural Oversized Name Lockup -->
-    <text
-      x="56"
-      y="162"
-      fill="#ffffff"
-      font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-      font-size="74"
-      font-weight="800"
-      letter-spacing="-2.4"
-    >KAREEM MAS3UD</text>
-
-    <!-- Hairline Rule -->
-    <line x1="56" y1="192" x2="1144" y2="192" stroke="url(#divider-line)" stroke-width="1" />
-
-    <!-- Primary Engineering Subtitle -->
-    <text
-      x="56"
-      y="229"
-      fill="#e6e6e6"
-      font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-      font-size="18"
-      font-weight="500"
-      letter-spacing="-0.2"
-    >Electrical &amp; Communications Engineer  ·  AI, IoT &amp; Telecom</text>
-
-    <!-- Raycast Monospace Pipe-Separated Metadata Strip -->
-    <text
-      x="56"
-      y="262"
-      fill="#9c9c9d"
-      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
-      font-size="12.5"
-      font-weight="400"
-      letter-spacing="0.15"
-    >B.Sc. (Hons) BUE &amp; LSBU '27   |   UNDP COP30 &amp; COP31 Fellow   |   Vice Chair IEEE BUE   |   New Cairo, EG</text>
-
-    <!-- Top Specular Inner Line -->
-    <line x1="20" y1="1.5" x2="1180" y2="1.5" stroke="url(#top-specular)" stroke-width="1" />
+  <!-- Subtle Architectural Grid Rules (Right Quadrant Only) -->
+  <g stroke="#ffffff" stroke-opacity="0.035" stroke-width="1">
+    <line x1="840" y1="16" x2="840" y2="294" />
+    <line x1="960" y1="16" x2="960" y2="294" />
+    <line x1="1080" y1="16" x2="1080" y2="294" />
+    <line x1="780" y1="100" x2="1184" y2="100" />
+    <line x1="780" y1="196" x2="1184" y2="196" />
   </g>
 
-  <!-- Crisp Outer Hairline Border -->
+  <!-- Native SVG SMIL Animated RF / Signal Reticle -->
+  <g>
+    <!-- Guide Circles -->
+    <circle cx="1052" cy="148" r="64" stroke="url(#signal-fade)" stroke-width="1" />
+    <circle cx="1052" cy="148" r="38" stroke="url(#signal-fade)" stroke-width="1">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="3.2s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Expanding Concentric RF Radar Pulse Waves (Primary + Staggered Echo) -->
+    <circle cx="1052" cy="148" r="10" fill="none" stroke="#ff6363" stroke-width="1.8">
+      <animate attributeName="r" values="10;66;66" keyTimes="0;0.82;1" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
+      <animate attributeName="opacity" values="0.72;0;0" keyTimes="0;0.82;1" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
+    </circle>
+    <circle cx="1052" cy="148" r="10" fill="none" stroke="#ff6363" stroke-width="1.3" opacity="0">
+      <animate attributeName="r" values="10;66;66" keyTimes="0;0.82;1" dur="3.2s" begin="1.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
+      <animate attributeName="opacity" values="0.45;0;0" keyTimes="0;0.82;1" dur="3.2s" begin="1.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
+    </circle>
+
+    <!-- Crosshair Axes -->
+    <line x1="972" y1="148" x2="1132" y2="148" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" />
+    <line x1="1052" y1="68" x2="1052" y2="228" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" />
+
+    <!-- Drifting Signal Waveform -->
+    <path d="M 988 148 Q 1004 122 1020 148 T 1052 148 T 1084 148 T 1116 148" stroke="#e6e6e6" stroke-width="1.6" stroke-dasharray="10 6" fill="none">
+      <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="2.4s" repeatCount="indefinite" />
+      <animate attributeName="stroke-opacity" values="0.32;0.7;0.32" dur="3.2s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Center Coral Pulse Beacon Node -->
+    <circle cx="1052" cy="148" r="4" fill="none" stroke="#ff6363" stroke-width="1.6">
+      <animate attributeName="r" values="4;12;12" keyTimes="0;0.78;1" dur="2.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
+      <animate attributeName="opacity" values="0.85;0;0" keyTimes="0;0.78;1" dur="2.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
+    </circle>
+    <circle cx="1052" cy="148" r="3.4" fill="#ff6363">
+      <animate attributeName="opacity" values="1;0.62;1" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Corner Precision Crop Marks -->
+  <g stroke="#363739" stroke-width="1" stroke-opacity="0.75">
+    <path d="M 20 32 V 20 H 32" />
+    <path d="M 1168 20 H 1180 V 32" />
+    <path d="M 20 278 V 290 H 32" />
+    <path d="M 1168 290 H 1180 V 278" />
+  </g>
+
+  <!-- Top Bar: Brand Mark (Left) + Live Portfolio Pill (Right) -->
+  <g transform="translate(56, 44)">
+    <!-- Coral Pulse Diamond Mark -->
+    <path d="M8 1L15 8L8 15L1 8L8 1Z" fill="#ff6363" />
+    <path d="M8 4.8L11.2 8L8 11.2L4.8 8L8 4.8Z" fill="#040506" />
+    <text
+      x="26"
+      y="12.5"
+      fill="#ffffff"
+      font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="13.5"
+      font-weight="600"
+      letter-spacing="0.2"
+    >kareemmas3ud</text>
+  </g>
+
+  <!-- Top-Right Live Domain Pill (SMIL Coral Pulse Breathing Halo: r 4 -> 12, opacity 0.85 -> 0, 2.4s) -->
+  <g transform="translate(972, 37)">
+    <rect x="0" y="0" width="172" height="28" rx="14" fill="#111214" stroke="#363739" stroke-width="1" />
+    <circle cx="16" cy="14" r="4" fill="none" stroke="#ff6363" stroke-width="1.6">
+      <animate attributeName="r" values="4;12;12" keyTimes="0;0.78;1" dur="2.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
+      <animate attributeName="opacity" values="0.85;0;0" keyTimes="0;0.78;1" dur="2.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
+    </circle>
+    <circle cx="16" cy="14" r="3.2" fill="#ff6363">
+      <animate attributeName="r" values="3;3.8;3" dur="2.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;0.6;1" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <text
+      x="30"
+      y="18"
+      fill="#e6e6e6"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="11.5"
+      font-weight="500"
+      letter-spacing="0.2"
+    >kareemmas3ud.me</text>
+  </g>
+
+  <!-- Architectural Oversized Name Lockup -->
+  <text
+    x="56"
+    y="162"
+    fill="#ffffff"
+    font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+    font-size="74"
+    font-weight="800"
+    letter-spacing="-2.4"
+  >KAREEM MAS3UD</text>
+
+  <!-- Hairline Rule -->
+  <line x1="56" y1="192" x2="1144" y2="192" stroke="url(#divider-line)" stroke-width="1" />
+
+  <!-- Primary Engineering Subtitle -->
+  <text
+    x="56"
+    y="229"
+    fill="#e6e6e6"
+    font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+    font-size="18"
+    font-weight="500"
+    letter-spacing="-0.2"
+  >Electrical &amp; Communications Engineer  ·  AI, IoT &amp; Telecom</text>
+
+  <!-- Raycast Monospace Pipe-Separated Metadata Strip -->
+  <text
+    x="56"
+    y="262"
+    fill="#9c9c9d"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    font-size="12.5"
+    font-weight="400"
+    letter-spacing="0.15"
+  >B.Sc. (Hons) BUE &amp; LSBU '27   |   UNDP COP30 &amp; COP31 Fellow   |   Vice Chair IEEE BUE   |   New Cairo, EG</text>
+
+  <!-- Top Specular Inner Line & Outer Hairline Border -->
+  <line x1="20" y1="1.5" x2="1180" y2="1.5" stroke="url(#top-specular)" stroke-width="1" />
   <rect x="0.5" y="0.5" width="1199" height="309" rx="19.5" stroke="#363739" stroke-width="1" />
 </svg>

@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://kareemmas3ud.me">
-  <img src="./assets/header.svg" alt="Kareem Mas3ud — Electrical & Communications Engineer" width="100%" />
+  <img src="https://raw.githubusercontent.com/KareemMas3ud/KareemMas3ud/main/assets/header.svg" alt="Kareem Mas3ud — Electrical & Communications Engineer" width="100%" />
 </a>
 
 <br /><br />
