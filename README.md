@@ -1,233 +1,112 @@
 <div align="center">
 
-<!-- Typing SVG Animation Header -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3500&pause=800&color=00C9FF&center=true&vCenter=true&multiline=true&width=900&height=100&lines=Hi+there%2C+I'm+Kareem+Masoud+%F0%9F%91%8B;Electrical+%26+Communications+Engineer)](https://git.io/typing-svg)
+<a href="https://kareemmas3ud.me">
+  <img src="./assets/header.svg" alt="Kareem Mas3ud — Electrical & Communications Engineer" width="100%" />
+</a>
 
-<!-- Waving Banner — desc uses + instead of & to avoid SVG XML entity parse error -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Kareem%20Masoud&fontSize=60&fontColor=fff&fontAlignY=35&desc=Electrical%20and%20Communications%20Engineer&descAlignY=60&descAlign=50" width="100%" />
+<br /><br />
 
-<!-- Social Badges -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kareem%20Masoud-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kareemmas3ud)
-[![IEEE Email](https://img.shields.io/badge/IEEE%20Email-kareemmas3ud%40ieee.org-00629B?style=for-the-badge&logo=ieee&logoColor=white)](mailto:kareemmas3ud@ieee.org)
-[![GitHub](https://img.shields.io/badge/GitHub-KareemMas3ud-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KareemMas3ud)
-![Visitor Count](https://komarev.com/ghpvc/?username=KareemMas3ud&style=for-the-badge&color=00c9ff&label=PROFILE+VIEWS)
+<a href="https://kareemmas3ud.me">
+  <img src="https://img.shields.io/badge/Portfolio-kareemmas3ud.me-e6e6e6?style=flat-square&labelColor=111214&logo=vercel&logoColor=ff6363" alt="Portfolio — kareemmas3ud.me" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/kareemmasoud">
+  <img src="https://img.shields.io/badge/LinkedIn-in%2Fkareemmasoud-1b1c1e?style=flat-square&labelColor=111214&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2U2ZTZlNiI%2BPHBhdGggZD0iTTE5IDNINWEyIDIgMCAwIDAtMiAydjE0YTIgMiAwIDAgMCAyIDJoMTRhMiAyIDAgMCAwIDItMlY1YTIgMiAwIDAgMC0yLTJ6TTguMyAxOEg1LjhWOS44aDIuNVYxOHpNNyA4LjdhMS41IDEuNSAwIDEgMSAwLTMgMS41IDEuNSAwIDAgMSAwIDN6TTE4LjIgMThoLTIuNXYtNC4zYzAtMS4xLS40LTEuOS0xLjQtMS45LS44IDAtMS4yLjUtMS40IDEuMS0uMS4yLS4xLjUtLjEuOFYxOGgtMi41VjkuOGgyLjR2MS4xYy4zLS41IDEtMS4zIDIuMy0xLjMgMS43IDAgMyAxLjEgMyAzLjVWMTh6Ii8%2BPC9zdmc%2B" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="mailto:kareemmas3ud@ieee.org">
+  <img src="https://img.shields.io/badge/Email-kareemmas3ud%40ieee.org-1b1c1e?style=flat-square&labelColor=111214&logo=ieee&logoColor=e6e6e6" alt="Email — kareemmas3ud@ieee.org" />
+</a>
+&nbsp;
+<a href="https://www.instagram.com/kareem_mas3ud/">
+  <img src="https://img.shields.io/badge/Instagram-%40kareem__mas3ud-1b1c1e?style=flat-square&labelColor=111214&logo=instagram&logoColor=e6e6e6" alt="Instagram" />
+</a>
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+### Engineering Snapshot
 
-```yaml
-name        : Kareem Mohammed (Kareem Masoud)
-university  : The British University in Egypt (BUE) × London South Bank University
-degree      : B.Eng. Electrical & Communications Engineering (Dual Award)
-scholarship : 100% Fully Funded — New Valley Governorate 🏆
-location    : Egypt 🇪🇬
-```
-
-- 🎓 **Senior undergraduate** pursuing a **dual degree** in ECE at **BUE × LSBU**
-- 🌍 **UNDP COP30 Simulation Fellow** — authored a technical policy paper on **AI applications in the transport sector**
-- 📡 Specializing in **Mobile Networks · Optical Backhaul · AI-Driven Telecommunications Systems**
-- 🏛️ **Vice Chairman**, IEEE BUE Student Branch
-- 💡 **Founder & Chairman**, IEEE BUE SIGHT Chapter *(Special Interest Group on Humanitarian Technology)*
-- 🤝 Actively collaborating with project partner **Rawan Essam** on advanced telecom, DSP & microwave engineering projects
-- 📬 Reach me at **kareemmas3ud@ieee.org**
+B.Sc. (Hons) Electrical & Communication Engineering undergraduate at **The British University in Egypt** (Dual Degree with **London South Bank University, UK** · Class of 2027), backed by a **100% Fully Funded Academic Excellence Scholarship** from New Valley Governorate.  
+Bridging RF/microwave hardware, optical & wireless communications, IoT digital twins, and applied AI/web systems.
 
 ---
 
-## 🛠️ Skills & Tech Stack
+### Featured Systems & Live Projects
 
-### 📡 Telecom & RF
-![5G NR](https://img.shields.io/badge/5G%20NR-Wireless-FF6B35?style=for-the-badge&logo=qualcomm&logoColor=white)
-![Massive MIMO](https://img.shields.io/badge/Massive%20MIMO-Antenna%20Systems-8A2BE2?style=for-the-badge&logo=signal&logoColor=white)
-![DWDM](https://img.shields.io/badge/Fiber%20Optics-DWDM-00C9FF?style=for-the-badge&logo=opsgenie&logoColor=white)
-![DSP](https://img.shields.io/badge/DSP-Signal%20Processing-FF4757?style=for-the-badge&logo=chartdotjs&logoColor=white)
-![CCNA](https://img.shields.io/badge/CCNA-Networking-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+| System | Focus | Summary | Links |
+| :--- | :--- | :--- | :--- |
+| **New Valley Hub** | `Live PWA · AI/RAG` | Bilingual AR/EN tourism & heritage platform (5 oases, 52 landmarks) with voice-enabled *Am Sa3eed* Gemini RAG guide; **1st Place — El-Wadi Yabtakir Hackathon**. | [`newvalley.kareemmas3ud.me`](https://newvalley.kareemmas3ud.me) · [Repo](https://github.com/KareemMas3ud/new-valley-hub) |
+| **Optical Link Power Budget Analyzer** | `Live App · Fiber Optics` | Silica fiber attenuation (`800–1700 nm`) & link power budget workstation; Python/NumPy engine + JS mirror validated **27/27 (0.00% err)** vs. Agrawal 5e. | [`optical.kareemmas3ud.me`](https://optical.kareemmas3ud.me) · [Repo](https://github.com/KareemMas3ud/optical-link-budget) |
+| **Smart Oasis — COP31 Digital Twin** | `Live App · IoT & AI` | Streamlit & Folium GIS dashboard modeling solar-first AI pump optimization, 8 well nodes (`W-01`–`W-08`), groundwater savings, and CO₂ offset (BUE COP31). | [`Live App`](https://smart-oasis-cop31.streamlit.app/) · [Repo](https://github.com/KareemMas3ud/smart-oasis-cop31) |
+| **Chebyshev AI Matcher** | `RF · Machine Learning` | `MLPRegressor` surrogate trained on MATLAB Small Reflection Theory data to synthesize 5-section Chebyshev impedance transformers (**0.12% error**) in a Streamlit RF GUI. | [Repo](https://github.com/KareemMas3ud/Chebyshev-AI-Matcher) |
+| **2.4 GHz Microstrip Rat-Race Coupler** | `RF Hardware · HFSS` | Analytical sizing, 3D ANSYS HFSS full-wave simulation, chemically etched FR4 PCB prototype with 50 Ω SMA launches, and `0–4 GHz` VNA validation. | [Repo](https://github.com/KareemMas3ud/Microwave-Rat-Race-Coupler) |
+| **End-to-End Digital Comm System** | `DSP · MATLAB` | Adaptive baseband PCM transceiver with Nyquist bit allocation, A-law companding (`A = 87.6`), and Polar NRZ recovery over AWGN channels. | [Repo](https://github.com/KareemMas3ud/End-to-End-Digital-Communication-System) |
 
-### 💻 Programming & Tools
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### ⚙️ Hardware & Electronics
-![PCB Design](https://img.shields.io/badge/PCB%20Design-EDA-009688?style=for-the-badge&logo=kicad&logoColor=white)
-![Embedded Systems](https://img.shields.io/badge/Embedded%20Systems-Microcontrollers-F39C12?style=for-the-badge&logo=arduino&logoColor=white)
-![PLC](https://img.shields.io/badge/PLC-Siemens%20%7C%20Delta-0073CF?style=for-the-badge&logo=siemens&logoColor=white)
-![Quartus](https://img.shields.io/badge/Intel%20Quartus-FPGA-1793D1?style=for-the-badge&logo=intel&logoColor=white)
+<sub>Additional repositories — including **FC 26 Lambda Analytics** (Kafka/PySpark), **4×4 MIMO-OFDM LTE** (Simulink), **Massive MIMO**, and **HireWire** — are listed in <a href="https://github.com/KareemMas3ud?tab=repositories">Repositories</a> and at <a href="https://kareemmas3ud.me/#projects">kareemmas3ud.me/#projects</a>.</sub>
 
 ---
 
-## 🚀 Highlighted Projects
+### Selected Honors & Leadership
+
+- **1st Place Winner — El-Wadi Yabtakir Hackathon** (`2026`) — Team victory with the live deployed platform [`newvalley.kareemmas3ud.me`](https://newvalley.kareemmas3ud.me).
+- **Founder & Chairman, IEEE SIGHT BUE** (*ESSAM Event Host Recognition Shield*) · **Vice Chairman & Head of Events, IEEE BUE** (and former Head of Secretary Team — **IEEE Region 8 Exemplary Branch** & 2× 1st-place national awards).
+- **UNDP & BUE COP31 / COP30 Simulation Fellow** — *Smart Oasis* groundwater platform & BUE Scholar published policy paper (`33+` downloads).
+- **100% Fully Funded University Scholarship** — Awarded by New Valley Governorate for academic excellence (B.Sc. Hons ECE, BUE × LSBU).
+
+---
+
+### Core Stack
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 📶 Massive MIMO & Cell-Free Architectures
-> **Performance Analysis of Massive MIMO & Cell-Free Network Topologies**
-
-Comparative study evaluating spectral efficiency, energy efficiency, and scalability of Massive MIMO vs. Cell-Free distributed antenna systems under realistic 5G channel conditions.
-
-`MATLAB` `5G NR` `MIMO` `Stochastic Geometry`
-
-</td>
-<td width="50%" valign="top">
-
-### 🔆 Optical Fiber Systems
-> **Spectral Characterization & COMSOL Multiphysics Modeling**
-
-End-to-end optical link analysis including chromatic dispersion, attenuation profiling, and mode-field simulation using COMSOL for DWDM backhaul design.
-
-`COMSOL` `Fiber Optics` `DWDM` `Photonics`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📡 2.4 GHz Microstrip Rat-Race Coupler
-> **Design, Simulation & Physical Fabrication**
-
-Designed and fabricated a 2.4 GHz rat-race coupler on Rogers substrate for WiFi / ISM-band applications, validated with VNA measurements and CST Microwave Studio simulations.
-
-`Microwave Engineering` `CST Studio` `RF Fabrication` `PCB`
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 AI-Driven Microwave Impedance Matching
-> **Neural Networks for RF Optimization**
-
-Developed a neural network model to automate impedance matching network synthesis, replacing iterative Smith Chart methods with a data-driven approach for broadband RF circuits.
-
-`Python` `TensorFlow` `RF Design` `Neural Networks`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center" valign="top">
-
-### 🗺️ New Valley Hub — Gemini RAG Assistant & Digital Tourism
-> **AI-Powered Tourism & Heritage Platform for the New Valley Governorate**
-
-Built a multimodal Gemini-powered RAG (Retrieval-Augmented Generation) assistant integrated with a Streamlit interface to promote digital tourism, cultural heritage, and civic engagement across the New Valley region.
-
-`Python` `Streamlit` `Google Gemini` `RAG` `LangChain` `Digital Transformation`
-
-</td>
-</tr>
+  <tr>
+    <td width="22%"><strong>Languages</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-1b1c1e?style=flat-square&logo=python&logoColor=e6e6e6" alt="Python" />
+      <img src="https://img.shields.io/badge/C%2B%2B-1b1c1e?style=flat-square&logo=cplusplus&logoColor=e6e6e6" alt="C++" />
+      <img src="https://img.shields.io/badge/MATLAB-1b1c1e?style=flat-square" alt="MATLAB" />
+      <img src="https://img.shields.io/badge/TypeScript-1b1c1e?style=flat-square&logo=typescript&logoColor=e6e6e6" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/VHDL%20%2F%20Verilog-1b1c1e?style=flat-square&logoColor=e6e6e6" alt="VHDL / Verilog" />
+      <img src="https://img.shields.io/badge/SQL-1b1c1e?style=flat-square&logo=sqlite&logoColor=e6e6e6" alt="SQL" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>AI &amp; Web</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Google%20Gemini%20%28RAG%29-1b1c1e?style=flat-square&logo=googlegemini&logoColor=e6e6e6" alt="Google Gemini RAG" />
+      <img src="https://img.shields.io/badge/scikit--learn-1b1c1e?style=flat-square&logo=scikitlearn&logoColor=e6e6e6" alt="scikit-learn" />
+      <img src="https://img.shields.io/badge/React%20%2F%20Next.js-1b1c1e?style=flat-square&logo=nextdotjs&logoColor=e6e6e6" alt="React / Next.js" />
+      <img src="https://img.shields.io/badge/Django-1b1c1e?style=flat-square&logo=django&logoColor=e6e6e6" alt="Django" />
+      <img src="https://img.shields.io/badge/Spring%20Boot-1b1c1e?style=flat-square&logo=springboot&logoColor=e6e6e6" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/Streamlit-1b1c1e?style=flat-square&logo=streamlit&logoColor=e6e6e6" alt="Streamlit" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Electronics, IoT &amp; Telecom</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/5G%20NR%20%2F%20LTE-1b1c1e?style=flat-square&logoColor=e6e6e6" alt="5G NR / LTE" />
+      <img src="https://img.shields.io/badge/Fiber%20Optics%20%28DWDM%29-1b1c1e?style=flat-square" alt="Fiber Optics DWDM" />
+      <img src="https://img.shields.io/badge/ANSYS%20HFSS%20%2F%20RF-1b1c1e?style=flat-square&logoColor=e6e6e6" alt="ANSYS HFSS / RF" />
+      <img src="https://img.shields.io/badge/LoRaWAN%20%2F%20NB--IoT-1b1c1e?style=flat-square&logoColor=e6e6e6" alt="LoRaWAN / NB-IoT" />
+      <img src="https://img.shields.io/badge/CCNA%20Networking-1b1c1e?style=flat-square&logo=cisco&logoColor=e6e6e6" alt="CCNA Networking" />
+      <img src="https://img.shields.io/badge/PCB%20%2F%20PLC%20%2F%20Quartus-1b1c1e?style=flat-square&logo=kicad&logoColor=e6e6e6" alt="PCB / PLC / Quartus" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Infra &amp; Tools</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Docker-1b1c1e?style=flat-square&logo=docker&logoColor=e6e6e6" alt="Docker" />
+      <img src="https://img.shields.io/badge/Apache%20Kafka%20%2F%20Spark-1b1c1e?style=flat-square&logo=apachekafka&logoColor=e6e6e6" alt="Apache Kafka / Spark" />
+      <img src="https://img.shields.io/badge/Linux-1b1c1e?style=flat-square&logo=linux&logoColor=e6e6e6" alt="Linux" />
+      <img src="https://img.shields.io/badge/Git-1b1c1e?style=flat-square&logo=git&logoColor=e6e6e6" alt="Git" />
+      <img src="https://img.shields.io/badge/Vercel-1b1c1e?style=flat-square&logo=vercel&logoColor=e6e6e6" alt="Vercel" />
+    </td>
+  </tr>
 </table>
 
 ---
 
-## 📊 GitHub Stats
-
 <div align="center">
-
-<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=KareemMas3ud&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00c9ff&icon_color=00c9ff&text_color=c9d1d9" />
-&nbsp;&nbsp;
-<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=KareemMas3ud&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00c9ff&text_color=c9d1d9" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=KareemMas3ud&theme=tokyonight&hide_border=true&background=0d1117&stroke=00c9ff&ring=00c9ff&fire=ff6b35&currStreakLabel=00c9ff" />
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=KareemMas3ud&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-[![Kareem's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=KareemMas3ud&bg_color=0d1117&color=00c9ff&line=00c9ff&point=ff6b35&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-## 🏅 Experience, Certifications & Leadership
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 💼 Internships & Fellowships
-- **I&C Engineering Intern** — *ENPPI*
-- **Network Infrastructure Intern** — *ITIDA & NTI*
-- **Summer Internship Program** — *CIB*
-- **COP30 Simulation Fellow** — *UNDP & BUE*
-- **Ambassador & TOT** — *NIGSD*
-
-</td>
-<td width="50%" valign="top">
-
-### 📜 Technical Certifications
-- **Master 5G Mobile Network (HCIA-5G)** — *Huawei & NTI*
-- **Optic Fiber & DWDM** — *ICTHub*
-- **IT Essentials: PC Hardware & Software** — *Cisco*
-- **Sustainability Foundations** — *PMI & LinkedIn Learning*
-- **Global Circles** — *Soliya*
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🏛️ Leadership & Affiliations
-- **Academic Honors:** 100% Fully Funded New Valley Governorate Scholar, Dual Degree Candidate (BUE × LSBU)
-- **IEEE Memberships:** Active Member (2+ Years), Computer Society, Sensors Council, Communications Society
-- **IEEE BUE Chapter:** Vice Chairman, SIGHT Founder, Secretary, WIE Treasurer, Induction & Recruitment
-- **Other Affiliations:** GAoS Membership, HIIVE Program Collaborator
-
-</td>
-</tr>
-</table>
-
----
-
-## 💬 Tech Quote of the Day
-
-<div align="center">
-  <a href="https://github.com/piyushsuthar/github-readme-quotes">
-    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dynamic Developer Quote" />
-  </a>
-</div>
-
----
-
-<div align="center">
-
-### 🌐 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kareemmas3ud)
-[![Email](https://img.shields.io/badge/IEEE%20Email-kareemmas3ud%40ieee.org-%2300629B?style=for-the-badge&logo=ieee&logoColor=white)](mailto:kareemmas3ud@ieee.org)
-
-<br/>
-
-<!-- Contribution heatmap -->
-<img src="https://ghchart.rshah009.com/00c9ff/KareemMas3ud" alt="Kareem's GitHub Contribution Chart" width="100%" />
-
-<br/>
-
-*"Engineering the future — one signal at a time."* 📡
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
-
+  <sub>Full CV, achievements gallery, and service inquiries → <a href="https://kareemmas3ud.me"><strong>kareemmas3ud.me</strong></a> &nbsp;|&nbsp; New Cairo, EG</sub>
 </div>

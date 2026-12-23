@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" fill="none" role="img" aria-label="Kareem Mas3ud — Electrical &amp; Communications Engineer">
+  <defs>
+    <!-- Base Obsidian Canvas -->
+    <linearGradient id="bg-base" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09070a" />
+      <stop offset="52%" stop-color="#07080a" />
+      <stop offset="100%" stop-color="#050608" />
+    </linearGradient>
+
+    <!-- Restrained Hero Crimson / Ember Atmospheric Wash -->
+    <radialGradient id="wash-crimson" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 28) rotate(14) scale(560 250)">
+      <stop offset="0%" stop-color="#ff6363" stop-opacity="0.16" />
+      <stop offset="42%" stop-color="#452324" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#07080a" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Counterbalance Midnight Slate / Cobalt Shadow -->
+    <radialGradient id="wash-slate" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(990 65) rotate(-12) scale(480 240)">
+      <stop offset="0%" stop-color="#1e365c" stop-opacity="0.22" />
+      <stop offset="52%" stop-color="#0d1628" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#07080a" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Top Specular Key-Cap Highlight -->
+    <linearGradient id="top-specular" x1="20" y1="0" x2="1180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.04" />
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.18" />
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04" />
+    </linearGradient>
+
+    <!-- Subtle Hairline Divider Gradient -->
+    <linearGradient id="divider-line" x1="56" y1="0" x2="1144" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#363739" stop-opacity="0.9" />
+      <stop offset="75%" stop-color="#363739" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#363739" stop-opacity="0.15" />
+    </linearGradient>
+
+    <!-- Subtle RF / Signal Arc Gradient -->
+    <linearGradient id="signal-fade" x1="870" y1="70" x2="1150" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.02" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03" />
+    </linearGradient>
+
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="1198" height="308" rx="19" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer Rounded Frame (Crisp in Both GitHub Dark & Light Mode) -->
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="1200" height="310" fill="url(#bg-base)" />
+    <rect x="0" y="0" width="1200" height="310" fill="url(#wash-crimson)" />
+    <rect x="0" y="0" width="1200" height="310" fill="url(#wash-slate)" />
+
+    <!-- Subtle Architectural Grid Rules (Right Quadrant Only) -->
+    <g stroke="#ffffff" stroke-opacity="0.03" stroke-width="1">
+      <line x1="840" y1="0" x2="840" y2="310" />
+      <line x1="960" y1="0" x2="960" y2="310" />
+      <line x1="1080" y1="0" x2="1080" y2="310" />
+      <line x1="780" y1="100" x2="1200" y2="100" />
+      <line x1="780" y1="196" x2="1200" y2="196" />
+    </g>
+
+    <!-- Restrained Precision RF / Waveform Motif -->
+    <g opacity="0.9">
+      <circle cx="1052" cy="148" r="64" stroke="url(#signal-fade)" stroke-width="1" />
+      <circle cx="1052" cy="148" r="38" stroke="url(#signal-fade)" stroke-width="1" />
+      <line x1="972" y1="148" x2="1132" y2="148" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1" />
+      <line x1="1052" y1="68" x2="1052" y2="228" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1" />
+      <path d="M 988 148 Q 1004 122 1020 148 T 1052 148 T 1084 148 T 1116 148" stroke="#e6e6e6" stroke-opacity="0.22" stroke-width="1.25" fill="none" />
+      <circle cx="1052" cy="148" r="3" fill="#ff6363" />
+    </g>
+
+    <!-- Corner Precision Crop Marks -->
+    <g stroke="#363739" stroke-width="1" stroke-opacity="0.75">
+      <path d="M 20 32 V 20 H 32" />
+      <path d="M 1168 20 H 1180 V 32" />
+      <path d="M 20 278 V 290 H 32" />
+      <path d="M 1168 290 H 1180 V 278" />
+    </g>
+
+    <!-- Top Bar: Brand Mark (Left) + Live Portfolio Pill (Right) -->
+    <g transform="translate(56, 44)">
+      <!-- Coral Pulse Diamond Mark (Exact Portfolio Nav Geometry) -->
+      <path d="M8 1L15 8L8 15L1 8L8 1Z" fill="#ff6363" />
+      <path d="M8 4.8L11.2 8L8 11.2L4.8 8L8 4.8Z" fill="#040506" />
+      <text
+        x="26"
+        y="12.5"
+        fill="#ffffff"
+        font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="13.5"
+        font-weight="600"
+        letter-spacing="0.2"
+      >kareemmas3ud</text>
+    </g>
+
+    <!-- Top-Right Live Domain Pill -->
+    <g transform="translate(972, 37)">
+      <rect x="0" y="0" width="172" height="28" rx="14" fill="#111214" stroke="#363739" stroke-width="1" />
+      <circle cx="16" cy="14" r="3" fill="#ff6363" />
+      <text
+        x="28"
+        y="18"
+        fill="#e6e6e6"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        font-size="11.5"
+        font-weight="500"
+        letter-spacing="0.2"
+      >kareemmas3ud.me</text>
+    </g>
+
+    <!-- Architectural Oversized Name Lockup -->
+    <text
+      x="56"
+      y="162"
+      fill="#ffffff"
+      font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="74"
+      font-weight="800"
+      letter-spacing="-2.4"
+    >KAREEM MAS3UD</text>
+
+    <!-- Hairline Rule -->
+    <line x1="56" y1="192" x2="1144" y2="192" stroke="url(#divider-line)" stroke-width="1" />
+
+    <!-- Primary Engineering Subtitle -->
+    <text
+      x="56"
+      y="229"
+      fill="#e6e6e6"
+      font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="18"
+      font-weight="500"
+      letter-spacing="-0.2"
+    >Electrical &amp; Communications Engineer  ·  AI, IoT &amp; Telecom</text>
+
+    <!-- Raycast Monospace Pipe-Separated Metadata Strip -->
+    <text
+      x="56"
+      y="262"
+      fill="#9c9c9d"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="12.5"
+      font-weight="400"
+      letter-spacing="0.15"
+    >B.Sc. (Hons) BUE &amp; LSBU '27   |   UNDP COP30 &amp; COP31 Fellow   |   Vice Chair IEEE BUE   |   New Cairo, EG</text>
+
+    <!-- Top Specular Inner Line -->
+    <line x1="20" y1="1.5" x2="1180" y2="1.5" stroke="url(#top-specular)" stroke-width="1" />
+  </g>
+
+  <!-- Crisp Outer Hairline Border -->
+  <rect x="0.5" y="0.5" width="1199" height="309" rx="19.5" stroke="#363739" stroke-width="1" />
+</svg>
