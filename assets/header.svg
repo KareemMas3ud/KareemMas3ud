@@ -38,15 +38,111 @@
 
     <!-- Subtle RF / Signal Arc Gradient -->
     <linearGradient id="signal-fade" x1="870" y1="70" x2="1150" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.02" />
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03" />
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.03" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04" />
     </linearGradient>
 
     <clipPath id="card-clip">
       <rect x="1" y="1" width="1198" height="308" rx="19" />
     </clipPath>
   </defs>
+
+  <style>
+    .live-dot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: dotBreath 3.6s ease-in-out infinite;
+    }
+    .live-halo {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: haloPulse 3.6s ease-out infinite;
+    }
+    .rf-ring-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: rfRipple 5.2s ease-out infinite;
+    }
+    .rf-outer-breath {
+      animation: subtleSweep 4.6s ease-in-out infinite;
+    }
+    .rf-wave {
+      stroke-dasharray: 9 7;
+      animation: waveDrift 6.5s linear infinite, subtleSweep 4.8s ease-in-out infinite;
+    }
+    .rf-node {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: dotBreath 3.8s ease-in-out infinite;
+    }
+
+    @keyframes dotBreath {
+      0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      50% {
+        opacity: 0.58;
+        transform: scale(0.92);
+      }
+    }
+
+    @keyframes haloPulse {
+      0% {
+        opacity: 0.42;
+        transform: scale(1);
+      }
+      70%, 100% {
+        opacity: 0;
+        transform: scale(2.35);
+      }
+    }
+
+    @keyframes rfRipple {
+      0% {
+        opacity: 0.24;
+        transform: scale(0.32);
+      }
+      80%, 100% {
+        opacity: 0;
+        transform: scale(1.06);
+      }
+    }
+
+    @keyframes subtleSweep {
+      0%, 100% {
+        opacity: 0.2;
+      }
+      50% {
+        opacity: 0.4;
+      }
+    }
+
+    @keyframes waveDrift {
+      from {
+        stroke-dashoffset: 0;
+      }
+      to {
+        stroke-dashoffset: -32;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .live-dot,
+      .live-halo,
+      .rf-ring-pulse,
+      .rf-outer-breath,
+      .rf-wave,
+      .rf-node {
+        animation: none !important;
+      }
+      .live-halo,
+      .rf-ring-pulse {
+        opacity: 0 !important;
+      }
+    }
+  </style>
 
   <!-- Outer Rounded Frame (Crisp in Both GitHub Dark & Light Mode) -->
   <g clip-path="url(#card-clip)">
@@ -63,14 +159,15 @@
       <line x1="780" y1="196" x2="1200" y2="196" />
     </g>
 
-    <!-- Restrained Precision RF / Waveform Motif -->
-    <g opacity="0.9">
+    <!-- Restrained Animated Precision RF / Waveform Reticle -->
+    <g>
       <circle cx="1052" cy="148" r="64" stroke="url(#signal-fade)" stroke-width="1" />
-      <circle cx="1052" cy="148" r="38" stroke="url(#signal-fade)" stroke-width="1" />
+      <circle cx="1052" cy="148" r="38" stroke="url(#signal-fade)" stroke-width="1" class="rf-outer-breath" />
+      <circle cx="1052" cy="148" r="62" stroke="#ff6363" stroke-width="1" class="rf-ring-pulse" />
       <line x1="972" y1="148" x2="1132" y2="148" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1" />
       <line x1="1052" y1="68" x2="1052" y2="228" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1" />
-      <path d="M 988 148 Q 1004 122 1020 148 T 1052 148 T 1084 148 T 1116 148" stroke="#e6e6e6" stroke-opacity="0.22" stroke-width="1.25" fill="none" />
-      <circle cx="1052" cy="148" r="3" fill="#ff6363" />
+      <path d="M 988 148 Q 1004 122 1020 148 T 1052 148 T 1084 148 T 1116 148" stroke="#e6e6e6" stroke-opacity="0.26" stroke-width="1.25" fill="none" class="rf-wave" />
+      <circle cx="1052" cy="148" r="3" fill="#ff6363" class="rf-node" />
     </g>
 
     <!-- Corner Precision Crop Marks -->
@@ -97,10 +194,11 @@
       >kareemmas3ud</text>
     </g>
 
-    <!-- Top-Right Live Domain Pill -->
+    <!-- Top-Right Live Domain Pill (Breathing Coral Pulse Indicator) -->
     <g transform="translate(972, 37)">
       <rect x="0" y="0" width="172" height="28" rx="14" fill="#111214" stroke="#363739" stroke-width="1" />
-      <circle cx="16" cy="14" r="3" fill="#ff6363" />
+      <circle cx="16" cy="14" r="3.2" stroke="#ff6363" stroke-width="1" class="live-halo" />
+      <circle cx="16" cy="14" r="3" fill="#ff6363" class="live-dot" />
       <text
         x="28"
         y="18"

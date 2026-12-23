@@ -55,6 +55,25 @@ Bridging RF/microwave hardware, optical & wireless communications, IoT digital t
 - **UNDP & BUE COP31 / COP30 Simulation Fellow** — *Smart Oasis* groundwater platform & BUE Scholar published policy paper (`33+` downloads).
 - **100% Fully Funded University Scholarship** — Awarded by New Valley Governorate for academic excellence (B.Sc. Hons ECE, BUE × LSBU).
 
+<details>
+<summary><strong>View Training, Internships &amp; Certifications</strong></summary>
+<br />
+
+**Technical Internships &amp; Training**
+- **Huawei Big Data Associate** — *Huawei &amp; NTI* (`Jul – Aug 2026`): 80-hour intensive in HDFS, MapReduce, YARN, Spark, Flink, Hive, HBase, Zookeeper &amp; Kafka.
+- **Light Current Systems Intern** — *Kepler Solutions* (`Jul – Aug 2026`): Fire Alarm Control networks, IP/Analog CCTV, enterprise LAN/WAN, PBX (MDF/IDF) &amp; access control.
+- **Network Infrastructure Trainee** — *NTI &amp; ITIDA* (`Aug – Sep 2025`): Enterprise hardware configuration, 50+ node virtualized topologies, routing, switching, IPv4/IPv6, ACLs &amp; NAT.
+- **Instrumentation &amp; Control Intern** — *ENPPI* (`Jul – Aug 2025`): PAGA &amp; ICS detailed design for 2 Oil &amp; Gas projects; AI energy optimization targeting 15% power reduction.
+- **5G Mobile Network Technology Intern (HCIA-5G)** — *Huawei &amp; NTI* (`Jun – Jul 2025`): 5G NR throughput modeling (up to 10 Gbps) &amp; `<1ms` latency 5G IoT Smart Grid concepts.
+- **Summer Internship Program** — *CIB*
+
+**Certifications, Fellowships &amp; Affiliations**
+- **Technical Certifications:** Optic Fiber &amp; DWDM (*ICTHub*) · IT Essentials: PC Hardware &amp; Software (*Cisco*) · Sustainability Foundations (*PMI &amp; LinkedIn Learning*)
+- **Leadership &amp; Global Programs:** Ambassador &amp; TOT (*NIGSD*) · Global Circles (*Soliya*) · GAoS Membership · HIIVE Program Collaborator
+- **IEEE Societies &amp; Roles:** Active IEEE Member (2+ yrs) — Communications Society, Computer Society &amp; Sensors Council · WIE Treasurer, Induction &amp; Recruitment (*IEEE BUE*)
+
+</details>
+
 ---
 
 ### Core Stack
@@ -104,6 +123,18 @@ Bridging RF/microwave hardware, optical & wireless communications, IoT digital t
     </td>
   </tr>
 </table>
+
+---
+
+### Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KareemMas3ud/KareemMas3ud/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KareemMas3ud/KareemMas3ud/output/github-contribution-grid-snake.svg" />
+    <img alt="Kareem Mas3ud GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/KareemMas3ud/KareemMas3ud/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
 
 ---
 
